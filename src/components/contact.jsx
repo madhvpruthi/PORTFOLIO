@@ -88,7 +88,7 @@ function Contact({ setContactInView }) {
 
 
                 <a 
-                  href="https://www.instagram.com/madhav._pruthi"
+                  href="https://www.instagram.com/madhavvpruthi"
                   target="_blank"
                   rel="noreferrer"
                   className="group relative text-gray-900 hover:text-indigo-600 transition-all duration-300"
