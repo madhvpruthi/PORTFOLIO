@@ -5,7 +5,7 @@ export const profile = {
   short: "Madhav",
   
   email: "madhavpruthi@icloud.com",
-  resume: "https://drive.google.com/file/d/15yoU2mdF39GctagLY-OgjVzUDK2EqLpF/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1Eh5NrpefjehEd0eSR_blwxdE6_YI4BaV/view?usp=sharing",
   github: "https://github.com/madhvpruthi",
   linkedin: "https://linkedin.com/in/madhavpruthi",
   instagram: "https://www.instagram.com/madhavvpruthi",
